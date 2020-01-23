@@ -27,3 +27,13 @@ All the pieces can be printed using an 3D printed and the base can be done using
 
 ![](https://cdn.instructables.com/FZD/LJON/H6MF42AQ/FZDLJONH6MF42AQ.LARGE.jpg?auto=webp&frame=1&width=933&height=1024&fit=bounds)
 
+# 8. Calculate cost estimation
+|slno|part|cost|
+|---|----|---|
+|1|Servo|850|
+|2|DC Motors|250|
+|3|Rod|100|
+|4|Shaft|200|
+|5|Couplings|300|
+|6|terminal blocks|450|
+|7|Robot Frame Screws & Bolts|700|
